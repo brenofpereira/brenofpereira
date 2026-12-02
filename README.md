@@ -18,7 +18,7 @@
 ![Github](https://img.shields.io/badge/github-000000?style=for-the-badge&logo=github&logoColor=white)
 
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=brenofpereira&layout=compact&theme=dark)
+<!-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=brenofpereira&layout=compact&theme=dark) -->
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 <details>
